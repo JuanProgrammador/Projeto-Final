@@ -1,0 +1,425 @@
+/* Configurações Globais (Reset)*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Estilização do cabeçalho */
+header{
+    display: flex;
+    justify-content: space-between; /* Afasta a logo do menu */
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #0b111e; /* Fundo escuro */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo{
+    color: #0000FF;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+header nav a{
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+header nav a:hover{
+    color: #00F0FF; /* Muda de cor ao passar o mouse */
+}
+
+/* --- Estilização do Banner (Hero) --- */
+.hero{
+    background-color: #0b111e;
+    min-height: 80vh;
+    display: flex;
+    justify-content: space-between; /* Divide o espaço entre texto e código */
+    align-items: center;
+    padding: 40px 8%;
+    gap: 40px; /*Espaço entre as duas colunas */
+}
+
+/* Coluna de texto */
+.hero-content{
+    max-width: 500px;
+}
+
+.hero-content .saudacao{
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.hero-content h1{
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.hero-content .subtitulo{
+    color: #0000FF;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero-content .descricao{
+    color: #94a3b8; /* Cinza claro para leitura*/
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.botoes{
+    display: flex;
+    gap: 15px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.btn-azul {
+    background-color:#0000FF;
+    color:#ffffff;
+}
+
+.btn-azul:hover{
+    background-color:#00F0FF;
+}
+
+.btn-transparente {
+    border: 1px solid #ffffff;
+    color:#ffffff
+}
+
+.btn-transparente:hover{
+    background-color: #ffffff;
+    color: #0b111e;
+}
+
+.hero-photo-container {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  max-width: 450px;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 320px; 
+  max-width: 320px; 
+  border-radius: 50%;
+  object-fit: cover;
+  border:4px solid #0000FF;
+  box-shadow: 0 0 20px rgba(0, 0, 255, 0.6),
+              0 0 40px rgba(0, 0, 255, 0.3);
+}
+
+/* --- ESTILIZAÇÃO DAS SEÇÕES DO MEIO --- */
+
+.secao-branca {
+    background-color: #ffffff;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.secao-cinza {
+    background-color: #f8fafc; 
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.container-centralizado {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Títulos das Seções */
+.container-centralizado h2 {
+    font-size: 2rem;
+    color: #0b111e;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+
+.linha-decorativa {
+    width: 50px;
+    height: 4px;
+    background-color: #0000FF; 
+    margin: 0 auto 30px auto; 
+    border-radius: 2px;
+}
+
+/* Texto do Sobre Mim */
+.secao-branca p {
+    font-size: 1.1rem;
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* --- GRADE DE HABILIDADES --- */
+.grade-habilidades {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px; 
+    flex-wrap: wrap; 
+    margin-top: 20px;
+}
+
+.item-habilidade {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 10px;
+}
+
+.item-habilidade img {
+    width: 60px;
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+
+.item-habilidade:hover img {
+    transform: translateY(-8px);
+}
+
+.item-habilidade span {
+    font-weight: 600;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* --- GRADE DE PROJETOS  --- */
+.grade-projetos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Faz os cards irem para baixo no celular */
+    margin-top: 20px;
+}
+
+/* O Card Individual */
+.card-projeto {
+    background-color: #ffffff;
+    max-width: 340px;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden; /* Garante que a imagem respeite as bordas redondas */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left; /* Alinha os textos à esquerda */
+    border: 1px solid #e2e8f0; /* Borda cinza */
+}
+
+/* Efeito ao passar o mouse no card */
+.card-projeto:hover {
+    transform: translateY(-10px); /* O card flutua para cima */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); /* A sombra aumenta */
+}
+
+/* Área da imagem dentro do card */
+.capa-projeto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+}
+
+/* Espaçamento dos textos dentro do card */
+.info-projeto {
+    padding: 25px 20px;
+}
+
+.info-projeto h3 {
+    font-size: 1.3rem;
+    color: #0b111e;
+    margin-bottom: 10px;
+}
+
+.info-projeto p {
+    font-size: 0.95rem;
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    min-height: 60px; /* Alinha a altura dos cards */
+}
+
+/* A tagzinha de tecnologia */
+.tag-tech {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0000FF; /* Azul do seu tema */
+}
+
+/* --- ESTILIZAÇÃO DO RODAPÉ  --- */
+footer {
+    background-color: #0b111e;
+    color: #ffffff;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.rodape-conteudo h3 {
+    color: #0000FF;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.rodape-conteudo p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.links-redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.links-redes a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.links-redes a:hover {
+    color: #00F0FF;
+}
+
+.rodape-conteudo .direitos {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* VERSÃO TABLET (Telas de até 768px de largura) */
+@media (max-width: 768px) {
+    /* Cabeçalho se adapta para formato de coluna */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav a {
+        margin-left: 0;
+        font-size: 0.9rem;
+    }
+
+    /* Banner Principal (Hero): Foto em cima, texto embaixo */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem; /* Letra ligeiramente menor para o Tablet */
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+
+    /* Reduz o tamanho da foto no tablet para equilibrar o espaço */
+    .profile-photo {
+        max-width: 280px;
+        height: 280px;
+    }
+
+    /* Ajuste de espaçamento das seções brancas e cinzas */
+    .secao-branca, .secao-cinza {
+        padding: 50px 5%;
+    }
+}
+
+/* VERSÃO MOBILE (Telas de até 414px de largura) */
+@media (max-width: 414px) {
+    /* Ajustes nos textos do topo para não estourarem a tela do celular */
+    .hero-content h1 {
+        font-size: 2rem; /* Título menor */
+    }
+
+    .hero-content .subtitulo {
+        font-size: 1.1rem;
+    }
+
+    .hero-content .descricao {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    /* Botões empilhados se o celular for muito estreito */
+    .botoes {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 100%; /* Botões ocupam a largura toda no celular, facilitando o toque com o polegar */
+        text-align: center;
+    }
+
+    /* Foto menor para encaixar no visor do celular de 414px */
+    .profile-photo {
+        max-width: 220px;
+        height: 220px;
+    }
+
+    /* Reduz o tamanho dos títulos das seções */
+    .container-centralizado h2 {
+        font-size: 1.6rem;
+    }
+
+    /* Os ícones de habilidade com um espaçamento menor */
+    .grade-habilidades {
+        gap: 15px;
+    }
+
+    .item-habilidade img {
+        width: 50px; /* Ícones um pouco menores */
+        height: 50px;
+    }
+} 
